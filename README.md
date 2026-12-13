@@ -4,7 +4,7 @@
 
 如果你在启动游戏时就开启 DLSS 和帧生成会闪屏，但进街区后再开就正常，这个工具可以帮你重复这套操作。它不会修复游戏的渲染引擎，也不适用于所有闪屏问题。
 
-**[下载完整 ZIP](https://github.com/guohaoran6665/ZZZ-DLSS-Auto/releases/download/v3.0.0-beta/ZZZ-DLSS-Auto-v3.0.0-beta.zip)** · [版本说明与校验值](https://github.com/guohaoran6665/ZZZ-DLSS-Auto/releases/tag/v3.0.0-beta) · [离线测试记录](TEST-REPORT.txt)
+**[下载完整 ZIP](https://github.com/Wuli-exe/ZZZ-DLSS-Auto/releases/download/v3.0.0-beta/ZZZ-DLSS-Auto-v3.0.0-beta.zip)** · [版本说明与校验值](https://github.com/Wuli-exe/ZZZ-DLSS-Auto/releases/tag/v3.0.0-beta) · [离线测试记录](TEST-REPORT.txt)
 
 > **先手动验证。** 在游戏里先关闭帧生成，再关闭超分辨率，正常退出。以 DX12 重启，进入街区后先开 DLSS，再开 DLSS 帧生成。如果仍然闪屏，建议跳过安装。
 >
